@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAG Document Text Extraction</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="workspace">
+        <div class="header">
+          <div>
+            <p class="eyebrow">LangChain + FastAPI</p>
+            <h1>RAG Document Text Extraction</h1>
+          </div>
+          <div class="status" id="status">Loading documents...</div>
+        </div>
+
+        <form class="question-form" id="questionForm">
+          <label for="question">Ask a question from the sample documents</label>
+          <div class="question-row">
+            <input
+              id="question"
+              name="question"
+              type="text"
+              value="What are the steps in a RAG pipeline?"
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Ask</button>
+          </div>
+        </form>
+
+        <section class="answer-panel">
+          <h2>Answer</h2>
+          <p id="answer">Your answer will appear here.</p>
+        </section>
+
+        <section class="sources-panel">
+          <h2>Retrieved Source Chunks</h2>
+          <div id="sources" class="sources"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

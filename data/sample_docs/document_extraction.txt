@@ -1,0 +1,7 @@
+Document Text Extraction
+
+Document text extraction is the process of reading text from files such as PDFs, scanned images, forms, invoices, contracts, and plain text documents.
+
+In a basic system, text extraction starts by loading a file and converting its content into clean text. For scanned files, optical character recognition is usually required. For text files, the content can be read directly.
+
+After extraction, the text is often cleaned, split into smaller sections, and stored for search or analysis.

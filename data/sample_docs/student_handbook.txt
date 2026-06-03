@@ -1,0 +1,7 @@
+Student Project Handbook
+
+Students should keep projects simple, readable, and easy to explain. A good project has a clear problem statement, sample input data, a working backend, a basic frontend, and short documentation.
+
+When presenting a project, students should explain the data flow before explaining the code. For a RAG project, the data flow starts with documents and ends with an answer supported by retrieved context.
+
+Clean variable names and small functions make the project easier for beginners to understand.

@@ -1,0 +1,7 @@
+Retrieval Augmented Generation
+
+Retrieval Augmented Generation, also called RAG, combines search with a language model. Instead of asking the language model to answer from memory, the system first searches documents for useful information.
+
+The retrieved text is passed to the model as context. The model then writes an answer based on that context.
+
+A RAG pipeline usually has five steps: load documents, split text, create embeddings, retrieve similar chunks, and generate an answer.
